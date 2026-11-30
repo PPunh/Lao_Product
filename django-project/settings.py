@@ -48,12 +48,17 @@ DEBUG = True
 ALLOWED_HOSTS = [
     "127.0.0.1",
     "localhost",
+    "laoproduct.com.la",
     "laoproduct-china.com.la",
     "10.8.61.14",
 ]
 
 # CSRF_TRUSTED_ORIGINS
 CSRF_TRUSTED_ORIGINS = [
+    "https://laoproduct.com.la",
+    "http://laoproduct.com.la",
+    "https://*.laoproduct.com.la",
+
     "https://laoproduct-china.com.la",
     "http://laoproduct-china.com.la",
     "https://*.laoproduct-china.com.la",
@@ -407,7 +412,7 @@ USE_X_FORWARDED_PORT = True
 PREFIX_DEFAULT_LANGUAGE = True
 NUMBER_GROUPING = 3
 
-# CAPTCHA OPTION 
+# CAPTCHA OPTION
 CAPTCHA_FONT_SIZE = 25
 CAPTCHA_LENGTH = 4
 CAPTCHA_IMAGE_SIZE = (120, 40)
